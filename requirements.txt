@@ -1,7 +1,4 @@
-Flask[async]
-requests
-aiohttp
-googleapis-common-protos
-pycryptodome
-protobuf
-Werkzeug
+flask>=3.0,<4.0
+flask-cors==4.0.1
+requests>=2.31,<3.0
+pycryptodome>=3.20,<4.0
