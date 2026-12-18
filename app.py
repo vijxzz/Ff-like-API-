@@ -20,7 +20,7 @@ GRANT_URLS = [
     "https://ffmconnect.live.gop.garenanow.com/api/v2/oauth/guest/token:grant",
 ]
 
-MAJOR_LOGIN_URL = "https://loginbp.ggblueshark.com/MajorLogin"
+MAJOR_LOGIN_URL = "https://loginbp.ppmainecoonghj.com/MajorLogin"
 
 # OB55 returns 200 with plaintext JWT inside binary body; OB56 currently returns 500 on this endpoint
 RELEASE_VERSIONS = ["OB55", "OB56", "OB54", "OB52"]
